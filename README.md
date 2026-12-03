@@ -4,6 +4,8 @@ How well can you recognise handwritten digits by comparing their pixels directly
 
 Inference on all 10,000 test images takes about 30 seconds on an NVIDIA T4 GPU.
 
+[Watch the MNIST demo on YouTube](https://www.youtube.com/watch?v=Tb4-YTIX1O0)
+
 ## How it works
 
 1. Treat each 28 × 28 grayscale image as a vector of 784 pixel values.
